@@ -1,0 +1,93 @@
+/* Selects all elements and removes default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Styles the whole webpage */
+body {
+    font-family: Arial, sans-serif; /* Sets font */
+    background: #f4f4f4; /* Light gray background */
+
+    display: flex; /* Enables Flexbox */
+    flex-direction: column; /* Arranges items vertically */
+    align-items: center; /* Centers items horizontally */
+
+    padding-top: 50px; /* Space from top */
+}
+
+/* Styles the heading */
+h1 {
+    color: #333; /* Dark gray text */
+    margin-bottom: 20px; /* Space below heading */
+}
+
+/* Styles the input box */
+input {
+    width: 300px; /* Input width */
+    padding: 10px; /* Space inside input */
+    border: 2px solid #ddd; /* Light border */
+    border-radius: 8px; /* Rounded corners */
+    outline: none; /* Removes default focus outline */
+    font-size: 16px; /* Text size */
+    margin-bottom: 10px; /* Space below input */
+}
+
+/* Changes border color when input is clicked */
+input:focus {
+    border-color: #4CAF50;
+}
+
+/* Styles all buttons */
+button {
+    padding: 10px 15px; /* Space inside button */
+    border: none; /* Removes border */
+    border-radius: 8px; /* Rounded corners */
+
+    background-color: #4CAF50; /* Green background */
+    color: white; /* White text */
+
+    font-size: 15px; /* Text size */
+    cursor: pointer; /* Hand cursor on hover */
+
+    transition: 0.3s; /* Smooth hover effect */
+}
+
+/* Changes button color when mouse hovers */
+button:hover {
+    background-color: #da5c99;
+}
+
+/* Styles the unordered list */
+ul {
+    margin-top: 20px; /* Space above list */
+    width: 350px; /* List width */
+    list-style: none; /* Removes bullets */
+}
+
+/* Styles each task item */
+li {
+    background: white; /* White card */
+
+    padding: 12px; /* Space inside task */
+    margin-bottom: 10px; /* Space between tasks */
+
+    border-radius: 8px; /* Rounded corners */
+
+    display: flex; /* Places text and button in one row */
+    justify-content: space-between; /* Pushes them apart */
+    align-items: center; /* Vertically centers items */
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Adds shadow */
+}
+
+/* Styles delete button */
+.delete {
+    background-color: #e0e01a; /* Red background */
+}
+
+/* Changes delete button color on hover */
+.delete:hover {
+    background-color: #10b1d5; /* Dark red */
+}
